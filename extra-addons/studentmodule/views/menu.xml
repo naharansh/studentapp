@@ -1,0 +1,6 @@
+<odoo>
+    <menuitem id="student_course_root" name="Student Management"/>
+    <menuitem id="student_menu" name="Students" parent="student_course_root" action="action_student"/>
+    <menuitem id="course_menu" name="Courses" parent="student_course_root" action="action_course"/>
+
+</odoo>
